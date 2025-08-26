@@ -1,0 +1,7 @@
+django
+djangorestframework
+django-cors-headers
+channels
+channels-redis
+pillow
+python-decouple

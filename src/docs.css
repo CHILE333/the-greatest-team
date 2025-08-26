@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+.docs-container {
+  background: #1a1a1a;
+  color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+}
+
+.docs-header {
+  position: sticky;
+  top: 0;
+  background: rgba(26, 26, 26, 0.95);
+  backdrop-filter: blur(10px);
+  padding: clamp(0.5rem, 2vw, 1rem) clamp(0.5rem, 2vw, 1rem);
+  display: flex;
+  align-items: center;
+  gap: clamp(0.5rem, 2vw, 1rem);
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(107, 33, 168, 0.5);
+}
+
+.docs-title {
+  font-size: clamp(1.2rem, 4vw, 1.8rem);
+  font-weight: 600;
+  color: #f5f5f5;
+  text-shadow: 0 0 10px #9333ea;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: #f5f5f5;
+  font-size: clamp(0.8rem, 2vw, 1rem);
+  cursor: pointer;
+}
+
+.docs-content {
+  padding: clamp(0.5rem, 2vw, 1rem);
+  overflow-y: auto;
+  flex: 1;
+}
+
+.project-doc {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(5px);
+  padding: clamp(0.5rem, 2vw, 1rem);
+  border-radius: 12px;
+  border: 1px solid #6b21a8;
+  margin-bottom: clamp(0.5rem, 2vw, 1rem);
+  display: flex;
+  gap: clamp(0.5rem, 2vw, 1rem);
+}
+
+.project-image {
+  width: clamp(80px, 20vw, 120px);
+  height: clamp(80px, 20vw, 120px);
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #9333ea;
+}
+
+.project-details {
+  flex: 1;
+}
+
+.project-details h2 {
+  font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+  color: #f5f5f5;
+  margin-bottom: 0.3rem;
+}
+
+.project-details p {
+  font-size: clamp(0.7rem, 2vw, 0.9rem);
+  color: #4b5563;
+  margin-bottom: 0.2rem;
+}
+
+.project-files {
+  margin-top: 0.5rem;
+}
+
+.project-files h3 {
+  font-size: clamp(0.8rem, 2vw, 1rem);
+  color: #f5f5f5;
+  margin-bottom: 0.3rem;
+}
+
+.file-link {
+  color: #9333ea;
+  text-decoration: none;
+  font-size: clamp(0.7rem, 2vw, 0.8rem);
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.file-link:hover {
+  text-decoration: underline;
+}
+
+.no-projects {
+  text-align: center;
+  font-size: clamp(0.8rem, 2vw, 1rem);
+  color: #4b5563;
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+/* Scrollbar Styling */
+.docs-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.docs-content::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.docs-content::-webkit-scrollbar-thumb {
+  background: #6b21a8;
+  border-radius: 4px;
+}
+
+.docs-content::-webkit-scrollbar-thumb:hover {
+  background: #9333ea;
+}
+
+/* Responsive Design */
+@media (max-width: 412px) {
+  .docs-title {
+    font-size: clamp(1rem, 3.5vw, 1.4rem);
+  }
+
+  .docs-header {
+    padding: clamp(0.3rem, 1vw, 0.5rem);
+  }
+
+  .project-doc {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .project-image {
+    width: clamp(60px, 18vw, 100px);
+    height: clamp(60px, 18vw, 100px);
+  }
+
+  .project-details h2 {
+    font-size: clamp(0.8rem, 2vw, 1rem);
+  }
+
+  .project-details p {
+    font-size: clamp(0.6rem, 1.8vw, 0.8rem);
+  }
+}
+
+@media (min-width: 413px) and (max-width: 768px) {
+  .project-doc {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .project-image {
+    width: clamp(70px, 18vw, 110px);
+    height: clamp(70px, 18vw, 110px);
+  }
+
+  .project-details h2 {
+    font-size: clamp(0.9rem, 2.2vw, 1.1rem);
+  }
+}
